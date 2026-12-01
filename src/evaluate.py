@@ -91,6 +91,7 @@ def run_experiments(trials=25, folds=10):
 
     output = RESULTS_DIR / f"{prefix}_fold_results.csv"
 
+
     results = []
     total = trials * folds * len(get_models())
     completed = 0
